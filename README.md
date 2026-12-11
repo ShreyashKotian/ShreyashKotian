@@ -242,7 +242,7 @@ A small-business website creation and preview platform enabling businesses to sh
 
 <p>
   <strong>Stack:</strong> React · Vite · TanStack Router · Next.js 16 · Supabase (PostgreSQL) · Drizzle ORM · Cloudflare Pages
-  &nbsp;&nbsp;
+  <br /><br />
   <a href="https://www.webready.tech"><img src="https://img.shields.io/badge/Live_Website-webready.tech-0891B2?style=flat-square&logo=cloudflarepages&logoColor=22D3EE&labelColor=161B22" alt="Visit WebReady" /></a>
   <a href="https://www.webready.tech/examples/"><img src="https://img.shields.io/badge/Design_Gallery-Examples-4F46E5?style=flat-square&labelColor=161B22" alt="WebReady Examples" /></a>
 </p>
