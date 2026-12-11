@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="100%" role="img" aria-labelledby="headerTitle headerDesc">
+  <title id="headerTitle">Shreyash Kotian — Full Stack and Generative AI Developer</title>
+  <desc id="headerDesc">Animated dark futuristic gradient wave banner introducing Shreyash Kotian: Building Software. Engineering Intelligence.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="20%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="85%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#1DCD9F" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#1DCD9F" />
+    </linearGradient>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1DCD9F" stop-opacity="0.30" />
+    </linearGradient>
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#1DCD9F" stop-opacity="0.50" />
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.90" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#1DCD9F" stop-opacity="0.90" />
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#8B949E" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+    <clipPath id="bannerClip">
+      <rect width="1280" height="320" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: 2px;
+      fill: #F0F6FC;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      letter-spacing: 3px;
+      fill: #22D3EE;
+    }
+    .tagline {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-weight: 500;
+      letter-spacing: 0.8px;
+      fill: #F0F6FC;
+      opacity: 0.92;
+    }
+    .meta {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-weight: 500;
+      fill: #8B949E;
+    }
+    .pulse {
+      animation: nodePulse 3.6s ease-in-out infinite;
+    }
+    .pulse-delay {
+      animation: nodePulse 3.6s ease-in-out 1.8s infinite;
+    }
+    .wave-float {
+      animation: waveShift 12s ease-in-out infinite alternate;
+    }
+    .wave-float-2 {
+      animation: waveShiftReverse 15s ease-in-out infinite alternate;
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes waveShift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-45px); }
+    }
+    @keyframes waveShiftReverse {
+      0% { transform: translateX(-35px); }
+      100% { transform: translateX(20px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .pulse-delay, .wave-float, .wave-float-2 { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Canvas & Atmospheric Glow -->
+    <rect width="1280" height="320" fill="url(#bgGrad)" />
+    <rect width="1280" height="320" fill="url(#gridPattern)" />
+    <rect width="1280" height="320" fill="url(#cyanGlow)" />
+    <rect width="1280" height="320" fill="url(#emeraldGlow)" />
+
+    <!-- Subtle Neural/Circuit Accents (Left & Right) -->
+    <g stroke="#22D3EE" stroke-opacity="0.24" stroke-width="1.2" fill="none">
+      <path d="M 68 78 L 130 78 L 164 112" />
+      <path d="M 1050 96 L 1125 96 L 1168 62 L 1222 62" />
+      <path d="M 1086 154 L 1152 154 L 1192 124" stroke="#6366F1" stroke-opacity="0.32" />
+    </g>
+    <circle class="pulse" cx="68" cy="78" r="3.5" fill="#22D3EE" />
+    <circle class="pulse-delay" cx="164" cy="112" r="3" fill="#1DCD9F" />
+    <circle class="pulse" cx="1050" cy="96" r="3.5" fill="#22D3EE" />
+    <circle class="pulse-delay" cx="1222" cy="62" r="3.5" fill="#1DCD9F" />
+    <circle class="pulse" cx="1192" cy="124" r="3" fill="#6366F1" />
+
+    <!-- Top Terminal Status Pill -->
+    <g transform="translate(465, 36)">
+      <rect x="0" y="0" width="350" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+      <circle class="pulse" cx="20" cy="14" r="4.5" fill="#1DCD9F" />
+      <text x="36" y="18.5" font-size="12" class="meta" fill="#F0F6FC">THANE, IN  //  OPEN SOURCE &amp; AI SYSTEMS</text>
+    </g>
+
+    <!-- Main Identity Typography -->
+    <text x="640" y="114" text-anchor="middle" font-size="15" class="subtitle">HI, I&apos;M</text>
+    <text x="640" y="168" text-anchor="middle" font-size="52" class="title">SHREYASH KOTIAN</text>
+
+    <!-- Accent Divider -->
+    <rect x="470" y="186" width="340" height="3" rx="1.5" fill="url(#accentBar)" />
+
+    <!-- Role & Tagline -->
+    <text x="640" y="218" text-anchor="middle" font-size="17" class="subtitle" fill="#F0F6FC" letter-spacing="2.4">FULL STACK &amp; GENERATIVE AI DEVELOPER</text>
+    <text x="640" y="246" text-anchor="middle" font-size="15.5" class="tagline" fill="#1DCD9F">Building Software. Engineering Intelligence.</text>
+
+    <!-- Layered Gradient Waves -->
+    <g class="wave-float-2">
+      <path d="M -60 285 Q 190 245 450 282 T 960 278 T 1360 286 L 1360 340 L -60 340 Z" fill="url(#waveBack)" />
+    </g>
+    <g class="wave-float">
+      <path d="M -40 296 Q 220 264 510 295 T 1040 290 T 1350 298 L 1350 340 L -40 340 Z" fill="url(#waveMid)" />
+    </g>
+    <path d="M 0 307 Q 280 282 640 305 T 1280 302 L 1280 320 L 0 320 Z" fill="url(#waveFront)" />
+
+    <!-- Crisp Outer Border -->
+    <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="15.25" fill="none" stroke="#30363D" stroke-width="1.5" />
+  </g>
+</svg>

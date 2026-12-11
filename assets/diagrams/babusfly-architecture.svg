@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="100%" role="img" aria-labelledby="diagTitle diagDesc">
+  <title id="diagTitle">Babus Fly — Real-Time Flight Metasearch &amp; SSE Architecture</title>
+  <desc id="diagDesc">Multi-provider fare aggregation, SHA-256 itinerary deduplication, and external booking handoff</desc>
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#121822" />
+    </linearGradient>
+    <linearGradient id="hdrBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#1DCD9F" />
+    </linearGradient>
+  </defs>
+  <style>
+    .hdr-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      fill: #F0F6FC;
+    }
+    .hdr-sub {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 400;
+      fill: #8B949E;
+    }
+    .badge-txt {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-weight: 600;
+      fill: #22D3EE;
+    }
+    .step-num {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-weight: 700;
+    }
+    .node-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      fill: #F0F6FC;
+    }
+    .node-sub {
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-weight: 500;
+      fill: #8B949E;
+    }
+    .flow-dash {
+      animation: dashMove 1.4s linear infinite;
+    }
+    .pulse {
+      animation: dotPulse 3s ease-in-out infinite;
+    }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -22; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-dash, .pulse { animation: none; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="14" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.5" />
+  <rect x="32" y="18" width="110" height="3" rx="1.5" fill="url(#hdrBar)" />
+  <text x="32" y="42" font-size="16" class="hdr-title">Babus Fly — Real-Time Flight Metasearch &amp; SSE Architecture</text>
+  <text x="32" y="62" font-size="12" class="hdr-sub">Multi-provider fare aggregation, SHA-256 itinerary deduplication, and external booking handoff</text>
+
+  <g transform="translate(948, 26)">
+    <rect x="0" y="0" width="220" height="26" rx="13" fill="#161B22" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1" />
+    <text x="110" y="17" text-anchor="middle" font-size="10.5" class="badge-txt">FLIGHT METASEARCH ENGINE</text>
+  </g>
+
+  <g>
+    <line x1="201" y1="140.0" x2="221" y2="140.0" stroke="#30363D" stroke-width="2" stroke-linecap="round" />
+    <line x1="201" y1="140.0" x2="221" y2="140.0" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 5" class="flow-dash" stroke-linecap="round" />
+    <polygon points="219,135.5 226,140.0 219,144.5" fill="#22D3EE" />
+  </g>
+  <g>
+    <line x1="395" y1="140.0" x2="415" y2="140.0" stroke="#30363D" stroke-width="2" stroke-linecap="round" />
+    <line x1="395" y1="140.0" x2="415" y2="140.0" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 5" class="flow-dash" stroke-linecap="round" />
+    <polygon points="413,135.5 420,140.0 413,144.5" fill="#38BDF8" />
+  </g>
+  <g>
+    <line x1="589" y1="140.0" x2="609" y2="140.0" stroke="#30363D" stroke-width="2" stroke-linecap="round" />
+    <line x1="589" y1="140.0" x2="609" y2="140.0" stroke="#6366F1" stroke-width="2" stroke-dasharray="6 5" class="flow-dash" stroke-linecap="round" />
+    <polygon points="607,135.5 614,140.0 607,144.5" fill="#6366F1" />
+  </g>
+  <g>
+    <line x1="783" y1="140.0" x2="803" y2="140.0" stroke="#30363D" stroke-width="2" stroke-linecap="round" />
+    <line x1="783" y1="140.0" x2="803" y2="140.0" stroke="#818CF8" stroke-width="2" stroke-dasharray="6 5" class="flow-dash" stroke-linecap="round" />
+    <polygon points="801,135.5 808,140.0 801,144.5" fill="#818CF8" />
+  </g>
+  <g>
+    <line x1="977" y1="140.0" x2="997" y2="140.0" stroke="#30363D" stroke-width="2" stroke-linecap="round" />
+    <line x1="977" y1="140.0" x2="997" y2="140.0" stroke="#10B981" stroke-width="2" stroke-dasharray="6 5" class="flow-dash" stroke-linecap="round" />
+    <polygon points="995,135.5 1002,140.0 995,144.5" fill="#10B981" />
+  </g>
+  <g>
+    <rect x="32" y="84" width="166" height="112" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <rect x="44" y="84" width="142" height="3" rx="1.5" fill="#22D3EE" />
+    <rect x="44" y="97" width="28" height="17" rx="5" fill="#22D3EE" fill-opacity="0.14" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="58" y="109" text-anchor="middle" font-size="10" class="step-num" fill="#22D3EE">01</text>
+    <circle cx="180" cy="105" r="3.2" fill="#22D3EE" class="pulse" />
+    <text x="115.0" y="133" text-anchor="middle" font-size="13.5" class="node-title">User</text><text x="115.0" y="151" text-anchor="middle" font-size="13.5" class="node-title">Search</text>
+    <text x="115.0" y="175" text-anchor="middle" font-size="10.5" class="node-sub">IATA + Dates</text>
+  </g>
+  <g>
+    <rect x="226" y="84" width="166" height="112" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <rect x="238" y="84" width="142" height="3" rx="1.5" fill="#38BDF8" />
+    <rect x="238" y="97" width="28" height="17" rx="5" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="252" y="109" text-anchor="middle" font-size="10" class="step-num" fill="#38BDF8">02</text>
+    <circle cx="374" cy="105" r="3.2" fill="#38BDF8" class="pulse" />
+    <text x="309.0" y="133" text-anchor="middle" font-size="13.5" class="node-title">Route</text><text x="309.0" y="151" text-anchor="middle" font-size="13.5" class="node-title">Adapters</text>
+    <text x="309.0" y="175" text-anchor="middle" font-size="10.5" class="node-sub">Multi-Provider</text>
+  </g>
+  <g>
+    <rect x="420" y="84" width="166" height="112" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <rect x="432" y="84" width="142" height="3" rx="1.5" fill="#6366F1" />
+    <rect x="432" y="97" width="28" height="17" rx="5" fill="#6366F1" fill-opacity="0.14" stroke="#6366F1" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="446" y="109" text-anchor="middle" font-size="10" class="step-num" fill="#6366F1">03</text>
+    <circle cx="568" cy="105" r="3.2" fill="#6366F1" class="pulse" />
+    <text x="503.0" y="133" text-anchor="middle" font-size="13.5" class="node-title">Data</text><text x="503.0" y="151" text-anchor="middle" font-size="13.5" class="node-title">Normalization</text>
+    <text x="503.0" y="175" text-anchor="middle" font-size="10.5" class="node-sub">SHA-256 Dedup</text>
+  </g>
+  <g>
+    <rect x="614" y="84" width="166" height="112" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <rect x="626" y="84" width="142" height="3" rx="1.5" fill="#818CF8" />
+    <rect x="626" y="97" width="28" height="17" rx="5" fill="#818CF8" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="640" y="109" text-anchor="middle" font-size="10" class="step-num" fill="#818CF8">04</text>
+    <circle cx="762" cy="105" r="3.2" fill="#818CF8" class="pulse" />
+    <text x="697.0" y="133" text-anchor="middle" font-size="13.5" class="node-title">SSE</text><text x="697.0" y="151" text-anchor="middle" font-size="13.5" class="node-title">Streaming</text>
+    <text x="697.0" y="175" text-anchor="middle" font-size="10.5" class="node-sub">Progressive Feed</text>
+  </g>
+  <g>
+    <rect x="808" y="84" width="166" height="112" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <rect x="820" y="84" width="142" height="3" rx="1.5" fill="#10B981" />
+    <rect x="820" y="97" width="28" height="17" rx="5" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="834" y="109" text-anchor="middle" font-size="10" class="step-num" fill="#10B981">05</text>
+    <circle cx="956" cy="105" r="3.2" fill="#10B981" class="pulse" />
+    <text x="891.0" y="133" text-anchor="middle" font-size="13.5" class="node-title">Flight</text><text x="891.0" y="151" text-anchor="middle" font-size="13.5" class="node-title">Comparison</text>
+    <text x="891.0" y="175" text-anchor="middle" font-size="10.5" class="node-sub">Filters &amp; Sort</text>
+  </g>
+  <g>
+    <rect x="1002" y="84" width="166" height="112" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <rect x="1014" y="84" width="142" height="3" rx="1.5" fill="#1DCD9F" />
+    <rect x="1014" y="97" width="28" height="17" rx="5" fill="#1DCD9F" fill-opacity="0.14" stroke="#1DCD9F" stroke-opacity="0.45" stroke-width="0.9" />
+    <text x="1028" y="109" text-anchor="middle" font-size="10" class="step-num" fill="#1DCD9F">06</text>
+    <circle cx="1150" cy="105" r="3.2" fill="#1DCD9F" class="pulse" />
+    <text x="1085.0" y="133" text-anchor="middle" font-size="13.5" class="node-title">External</text><text x="1085.0" y="151" text-anchor="middle" font-size="13.5" class="node-title">Booking</text>
+    <text x="1085.0" y="175" text-anchor="middle" font-size="10.5" class="node-sub">Partner Handoff</text>
+  </g>
+
+  <text x="1168" y="222" text-anchor="end" font-size="10" class="node-sub">Shreyash Kotian  //  Architecture &amp; Delivery Flow</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 224" width="495" height="224" role="img" aria-label="Top Languages for ShreyashKotian">
+  <defs>
+    <clipPath id="langBarClip-dark">
+      <rect x="24" y="66" width="447" height="10" rx="5" />
+    </clipPath>
+    <linearGradient id="langAccent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-weight: 700; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-weight: 500; }
+    .mono { font-family: 'SFMono-Regular', Consolas, Menlo, monospace; font-weight: 500; }
+  </style>
+  <rect x="0.75" y="0.75" width="493.5" height="222.5" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5" />
+  <rect x="24" y="16" width="84" height="3" rx="1.5" fill="url(#langAccent-dark)" />
+  <text x="24" y="38" font-size="15.5" fill="#F0F6FC" class="title">Most Used Languages (Public Repos)</text>
+  <text x="471" y="37" text-anchor="end" font-size="10" fill="#8B949E" class="mono">NON-FORK</text>
+  <rect x="24" y="66" width="447" height="10" rx="5" fill="#21262D" />
+  <g clip-path="url(#langBarClip-dark)">
+    <rect x="24.00" y="66" width="186.44" height="10" fill="#3178c6" />
+    <rect x="210.44" y="66" width="115.08" height="10" fill="#663399" />
+    <rect x="325.52" y="66" width="103.12" height="10" fill="#3572A5" />
+    <rect x="428.64" y="66" width="27.33" height="10" fill="#e34c26" />
+    <rect x="455.96" y="66" width="8.94" height="10" fill="#f1e05a" />
+    <rect x="464.90" y="66" width="2.48" height="10" fill="#c6538c" />
+    <rect x="467.37" y="66" width="3.63" height="10" fill="#8B949E" />
+  </g>
+  <circle cx="26" cy="100" r="4.5" fill="#3178c6" />  <text x="38" y="104" font-size="12.5" fill="#F0F6FC" class="sans">TypeScript</text>  <text x="232" y="104" text-anchor="end" font-size="12" fill="#8B949E" class="mono">41.7%</text>
+  <circle cx="254" cy="100" r="4.5" fill="#663399" />  <text x="266" y="104" font-size="12.5" fill="#F0F6FC" class="sans">CSS</text>  <text x="460" y="104" text-anchor="end" font-size="12" fill="#8B949E" class="mono">25.7%</text>
+  <circle cx="26" cy="126" r="4.5" fill="#3572A5" />  <text x="38" y="130" font-size="12.5" fill="#F0F6FC" class="sans">Python</text>  <text x="232" y="130" text-anchor="end" font-size="12" fill="#8B949E" class="mono">23.1%</text>
+  <circle cx="254" cy="126" r="4.5" fill="#e34c26" />  <text x="266" y="130" font-size="12.5" fill="#F0F6FC" class="sans">HTML</text>  <text x="460" y="130" text-anchor="end" font-size="12" fill="#8B949E" class="mono">6.1%</text>
+  <circle cx="26" cy="152" r="4.5" fill="#f1e05a" />  <text x="38" y="156" font-size="12.5" fill="#F0F6FC" class="sans">JavaScript</text>  <text x="232" y="156" text-anchor="end" font-size="12" fill="#8B949E" class="mono">2.0%</text>
+  <circle cx="254" cy="152" r="4.5" fill="#c6538c" />  <text x="266" y="156" font-size="12.5" fill="#F0F6FC" class="sans">SCSS</text>  <text x="460" y="156" text-anchor="end" font-size="12" fill="#8B949E" class="mono">0.6%</text>
+  <circle cx="26" cy="178" r="4.5" fill="#8B949E" />  <text x="38" y="182" font-size="12.5" fill="#F0F6FC" class="sans">Other</text>  <text x="232" y="182" text-anchor="end" font-size="12" fill="#8B949E" class="mono">0.8%</text>
+  <text x="471" y="210" text-anchor="end" font-size="9.5" fill="#8B949E" class="mono">By repository byte share • 2026-12-11 UTC</text>
+</svg>
