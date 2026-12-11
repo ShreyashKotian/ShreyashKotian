@@ -19,13 +19,6 @@
   </a>
 </div>
 
-<div align="center">
-  <a href="https://github.com/ShreyashKotian?tab=followers">
-    <img src="https://img.shields.io/github/followers/ShreyashKotian?style=for-the-badge&logo=github&logoColor=22D3EE&color=0891B2&labelColor=161B22&label=Followers" alt="GitHub Followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=ShreyashKotian&style=for-the-badge&color=4F46E5&labelColor=161B22&label=Profile+Views" alt="Profile Views" />
-</div>
-
 <br />
 
 <div align="center">
