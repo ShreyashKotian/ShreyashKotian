@@ -550,16 +550,6 @@ Most AI-generated e-commerce demos break under real concurrency, lack proper adm
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ShreyashKotian&theme=transparent&background=0D1117&border=30363D&ring=22D3EE&fire=1DCD9F&currStreakLabel=22D3EE&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E&currStreakNum=F0F6FC&stroke=30363D&disable_animations=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ShreyashKotian&theme=transparent&background=FFFFFF&border=D0D7DE&ring=0891B2&fire=059669&currStreakLabel=0891B2&sideNums=1F2328&sideLabels=57606A&dates=57606A&currStreakNum=1F2328&stroke=D0D7DE&disable_animations=true" />
-    <img src="https://streak-stats.demolab.com/?user=ShreyashKotian&theme=transparent&background=0D1117&border=30363D&ring=22D3EE&fire=1DCD9F&currStreakLabel=22D3EE&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E&currStreakNum=F0F6FC&stroke=30363D&disable_animations=true" alt="Shreyash Kotian GitHub Streak Statistics" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
   <img src="assets/branding/section-divider.svg" width="100%" alt="" />
 </div>
 
