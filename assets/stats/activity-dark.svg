@@ -13,7 +13,7 @@
   <rect x="0.75" y="0.75" width="988.5" height="234.5" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.5" />
   <rect x="34" y="16" width="110" height="3" rx="1.5" fill="url(#actAccent-dark)" />
   <text x="34" y="40" font-size="16" fill="#F0F6FC" class="title">Public Contribution Activity (52 Weeks)</text>
-  <text x="956" y="39" text-anchor="end" font-size="11.5" fill="#8B949E" class="mono">89 contributions • 8 active days • longest 12m streak 3d</text>
+  <text x="956" y="39" text-anchor="end" font-size="11.5" fill="#8B949E" class="mono">93 contributions • 9 active days • longest 12m streak 3d</text>
   <line x1="34" y1="54" x2="956" y2="54" stroke="#30363D" stroke-width="1" />
   <rect x="34.0" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="34.0" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
@@ -378,7 +378,8 @@
   <rect x="936.7" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="936.7" y="144.8" width="13.5" height="13.5" rx="3" fill="#39D353" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="936.7" y="162.5" width="13.5" height="13.5" rx="3" fill="#26A641" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <text x="34" y="216" font-size="10.5" fill="#8B949E" class="mono">Source: GitHub GraphQL contributionCalendar (2026-12-11 UTC)</text>
+  <rect x="936.7" y="180.2" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <text x="34" y="216" font-size="10.5" fill="#8B949E" class="mono">Source: GitHub GraphQL contributionCalendar (2026-12-12 UTC)</text>
   <text x="795" y="216" text-anchor="end" font-size="10.5" fill="#8B949E" class="mono">Less</text>
   <rect x="805" y="206" width="12" height="12" rx="2.5" fill="#161B22" stroke="#30363D" stroke-opacity="0.4" stroke-width="0.6" />
   <rect x="821" y="206" width="12" height="12" rx="2.5" fill="#0E4429" stroke="#30363D" stroke-opacity="0.4" stroke-width="0.6" />
