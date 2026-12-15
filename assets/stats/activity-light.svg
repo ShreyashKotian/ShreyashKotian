@@ -374,7 +374,8 @@
   <rect x="919.0" y="180.2" width="13.5" height="13.5" rx="3" fill="#40C463" stroke="#D0D7DE" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="936.7" y="74.0" width="13.5" height="13.5" rx="3" fill="#EBEDF0" stroke="#D0D7DE" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="936.7" y="91.7" width="13.5" height="13.5" rx="3" fill="#EBEDF0" stroke="#D0D7DE" stroke-opacity="0.35" stroke-width="0.6" />
-  <text x="34" y="216" font-size="10.5" fill="#57606A" class="mono">Source: GitHub GraphQL contributionCalendar (2026-12-14 UTC)</text>
+  <rect x="936.7" y="109.4" width="13.5" height="13.5" rx="3" fill="#EBEDF0" stroke="#D0D7DE" stroke-opacity="0.35" stroke-width="0.6" />
+  <text x="34" y="216" font-size="10.5" fill="#57606A" class="mono">Source: GitHub GraphQL contributionCalendar (2026-12-15 UTC)</text>
   <text x="795" y="216" text-anchor="end" font-size="10.5" fill="#57606A" class="mono">Less</text>
   <rect x="805" y="206" width="12" height="12" rx="2.5" fill="#EBEDF0" stroke="#D0D7DE" stroke-opacity="0.4" stroke-width="0.6" />
   <rect x="821" y="206" width="12" height="12" rx="2.5" fill="#9BE9A8" stroke="#D0D7DE" stroke-opacity="0.4" stroke-width="0.6" />

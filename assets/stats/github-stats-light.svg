@@ -22,12 +22,12 @@
   <circle cx="28" cy="118" r="3.5" fill="#059669" />  <text x="42" y="122" font-size="12.5" fill="#57606A" class="sans">Contributions (12 Mo)</text>  <text x="315" y="122" text-anchor="end" font-size="13" fill="#1F2328" class="mono-b">93</text>
   <circle cx="28" cy="142" r="3.5" fill="#0891B2" />  <text x="42" y="146" font-size="12.5" fill="#57606A" class="sans">Commits (12 Mo)</text>  <text x="315" y="146" text-anchor="end" font-size="13" fill="#1F2328" class="mono-b">87</text>
   <circle cx="28" cy="166" r="3.5" fill="#4F46E5" />  <text x="42" y="170" font-size="12.5" fill="#57606A" class="sans">Pull Requests (12 Mo)</text>  <text x="315" y="170" text-anchor="end" font-size="13" fill="#1F2328" class="mono-b">0</text>
-  <circle cx="28" cy="190" r="3.5" fill="#059669" />  <text x="42" y="194" font-size="12.5" fill="#57606A" class="sans">Followers / Since</text>  <text x="315" y="194" text-anchor="end" font-size="13" fill="#1F2328" class="mono-b">2  •  2020</text>
+  <circle cx="28" cy="190" r="3.5" fill="#059669" />  <text x="42" y="194" font-size="12.5" fill="#57606A" class="sans">Followers / Since</text>  <text x="315" y="194" text-anchor="end" font-size="13" fill="#1F2328" class="mono-b">3  •  2020</text>
   <g transform="translate(408, 128)">
     <circle cx="0" cy="0" r="46" fill="#F6F8FA" stroke="#EAECEF" stroke-width="7" />
     <circle cx="0" cy="0" r="46" fill="none" stroke="url(#stRing-light)" stroke-width="7" stroke-dasharray="225 289" stroke-linecap="round" transform="rotate(-90)" />
     <text x="0" y="-2" text-anchor="middle" font-size="22" fill="#1F2328" class="mono-b">93</text>
     <text x="0" y="15" text-anchor="middle" font-size="9.5" fill="#57606A" class="mono">12M CONTS</text>
   </g>
-  <text x="471" y="210" text-anchor="end" font-size="9.5" fill="#57606A" class="mono">Updated 2026-12-14 UTC</text>
+  <text x="471" y="210" text-anchor="end" font-size="9.5" fill="#57606A" class="mono">Updated 2026-12-15 UTC</text>
 </svg>
