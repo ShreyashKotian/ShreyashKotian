@@ -130,14 +130,14 @@
   <rect x="317.2" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="317.2" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="317.2" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="317.2" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="317.2" y="127.1" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="317.2" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="317.2" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="317.2" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="334.9" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="334.9" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="334.9" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="334.9" y="127.1" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="334.9" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="334.9" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="334.9" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="334.9" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
@@ -235,22 +235,22 @@
   <rect x="582.7" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="582.7" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="582.7" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="582.7" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="582.7" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="582.7" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="582.7" y="127.1" width="13.5" height="13.5" rx="3" fill="#0E4429" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="582.7" y="144.8" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="582.7" y="162.5" width="13.5" height="13.5" rx="3" fill="#0E4429" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="582.7" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="600.4" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="600.4" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="600.4" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="600.4" y="127.1" width="13.5" height="13.5" rx="3" fill="#0E4429" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="600.4" y="144.8" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="600.4" y="162.5" width="13.5" height="13.5" rx="3" fill="#0E4429" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="600.4" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="600.4" y="144.8" width="13.5" height="13.5" rx="3" fill="#0E4429" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="600.4" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="600.4" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="618.1" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="618.1" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="618.1" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="618.1" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="618.1" y="144.8" width="13.5" height="13.5" rx="3" fill="#0E4429" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="618.1" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="618.1" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="618.1" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="635.8" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
@@ -302,14 +302,14 @@
   <rect x="742.0" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="742.0" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="742.0" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="759.7" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="759.7" y="74.0" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="759.7" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="759.7" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="759.7" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="759.7" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="759.7" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="759.7" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="777.4" y="74.0" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="777.4" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="777.4" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="777.4" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="777.4" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
@@ -362,24 +362,18 @@
   <rect x="901.3" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="901.3" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="901.3" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="901.3" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="901.3" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="901.3" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="901.3" y="144.8" width="13.5" height="13.5" rx="3" fill="#39D353" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="901.3" y="162.5" width="13.5" height="13.5" rx="3" fill="#26A641" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="901.3" y="180.2" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="919.0" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="919.0" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="919.0" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="919.0" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="919.0" y="144.8" width="13.5" height="13.5" rx="3" fill="#39D353" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="919.0" y="162.5" width="13.5" height="13.5" rx="3" fill="#26A641" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="919.0" y="180.2" width="13.5" height="13.5" rx="3" fill="#006D32" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="919.0" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="919.0" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
+  <rect x="919.0" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
   <rect x="936.7" y="74.0" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="936.7" y="91.7" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="936.7" y="109.4" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="936.7" y="127.1" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="936.7" y="144.8" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="936.7" y="162.5" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <rect x="936.7" y="180.2" width="13.5" height="13.5" rx="3" fill="#161B22" stroke="#30363D" stroke-opacity="0.35" stroke-width="0.6" />
-  <text x="34" y="216" font-size="10.5" fill="#8B949E" class="mono">Source: GitHub GraphQL contributionCalendar (2026-12-19 UTC)</text>
+  <text x="34" y="216" font-size="10.5" fill="#8B949E" class="mono">Source: GitHub GraphQL contributionCalendar (2026-12-20 UTC)</text>
   <text x="795" y="216" text-anchor="end" font-size="10.5" fill="#8B949E" class="mono">Less</text>
   <rect x="805" y="206" width="12" height="12" rx="2.5" fill="#161B22" stroke="#30363D" stroke-opacity="0.4" stroke-width="0.6" />
   <rect x="821" y="206" width="12" height="12" rx="2.5" fill="#0E4429" stroke="#30363D" stroke-opacity="0.4" stroke-width="0.6" />
