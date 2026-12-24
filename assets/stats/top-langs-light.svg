@@ -34,5 +34,5 @@
   <circle cx="26" cy="152" r="4.5" fill="#f1e05a" />  <text x="38" y="156" font-size="12.5" fill="#1F2328" class="sans">JavaScript</text>  <text x="232" y="156" text-anchor="end" font-size="12" fill="#57606A" class="mono">2.0%</text>
   <circle cx="254" cy="152" r="4.5" fill="#c6538c" />  <text x="266" y="156" font-size="12.5" fill="#1F2328" class="sans">SCSS</text>  <text x="460" y="156" text-anchor="end" font-size="12" fill="#57606A" class="mono">0.6%</text>
   <circle cx="26" cy="178" r="4.5" fill="#57606A" />  <text x="38" y="182" font-size="12.5" fill="#1F2328" class="sans">Other</text>  <text x="232" y="182" text-anchor="end" font-size="12" fill="#57606A" class="mono">0.8%</text>
-  <text x="471" y="210" text-anchor="end" font-size="9.5" fill="#57606A" class="mono">By repository byte share • 2026-12-23 UTC</text>
+  <text x="471" y="210" text-anchor="end" font-size="9.5" fill="#57606A" class="mono">By repository byte share • 2026-12-24 UTC</text>
 </svg>
